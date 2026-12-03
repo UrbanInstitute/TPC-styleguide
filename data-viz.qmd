@@ -186,7 +186,7 @@ Refer to the Urban style guide for further elaboration on this guidance, and inf
 
 Datawrapper is an online, browser-based tool that enables users to create interactive and responsive charts, tables, and choropleth maps. Sensitive data or data with PII should not be used. [Here's](https://www.datawrapper.de/blog/chart-types-guide) an overview of chart types supported in Datawrapper.
 
-Datawrapper graphs are appropriate for web-only publications like blogs and features. Contact [Lillian Hunter](mailto:lhunter@urban.org) tpc-analysts to have Datawrapper graphs made with TPC styling for blog posts, social media, or other online uses.
+Datawrapper graphs are appropriate for web-only publications like blogs and features. Contact `tpc-analysts` to have Datawrapper graphs made with TPC styling for blog posts, social media, or other online uses.
 
 To ensure Datawrapper figures meeting TPC formatting guidelines, please consult [this document](https://urbanorg.box.com/s/09yuygkyzkyvw8ayms46txeb0xe8axca).
 
@@ -196,7 +196,11 @@ To ensure Datawrapper figures meeting TPC formatting guidelines, please consult 
 
 #### Graphs for Web
 
+##### Static (R or Excel)
+
 ![](img/web_figure_specs.png)
+
+##### Interactive (Datawrapper)
 
 ```{=html}
 <p>
@@ -208,11 +212,11 @@ To ensure Datawrapper figures meeting TPC formatting guidelines, please consult 
 
 ![](img/print_figure_specs.png)
 
-**Tables**: Tables can be formatted manually in Excel to match the example tables provided in TPC's [publication templates](publications.qmd#templates)
+**Tables**: Tables can be formatted manually in Excel to match the example tables provided in TPC's [publication templates](publications.qmd#templates). Tables can also be formatted in Datawrapper
 
 ## R
 
-`tpcthemes` is a set of utilites designed to layer over `urbnthemes` and `urbnmapr` to create static, TPC-themed plots and maps in R. `tpcthemes` is in development.
+`tpcthemes` is a set of utilities designed to layer over `urbnthemes` and `urbnmapr` to create static, TPC-themed plots and maps in R. `tpcthemes` is in development.
 
 ``` r
 install.packages("remotes")
@@ -229,7 +233,7 @@ You must have Github credentials configured in your R environment in order to ac
 
 The following examples use the styles and colors to illustrate common chart types. [Download the master example file](excel-files/chart-styles.xlsx).
 
-## Bar and Column Charts
+## Column Charts
 
 ### When to Use a Bar or Column Chart
 
@@ -524,9 +528,11 @@ ggplot(data, aes(x = quintile, y = value, fill = scenario)) +
 
 ![](img/grouped-column-3.png)
 
+#### Datawrapper
+
 ```{=html}
 <p>
-  <iframe title="Impact of Canditates' Tax Proposals on Workers" aria-label="Grouped column chart" id="datawrapper-chart-bQ3Et" src="https://datawrapper.dwcdn.net/bQ3Et/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="508" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+  <iframe title="Impact of Candidates' Tax Proposals on Workers" aria-label="Grouped column chart" id="datawrapper-chart-bQ3Et" src="https://datawrapper.dwcdn.net/bQ3Et/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="508" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
 </p>
 ```
 
@@ -762,6 +768,11 @@ ggplot(data, aes(x = year, y = value, fill = series)) +
 #### Excel
 
 ![](img/area2.png)
+
+#### Datawrapper
+
+<iframe title="Growth of Refundable Credits Over Time" aria-label="Area Chart" id="datawrapper-chart-2xntB" src="https://datawrapper.dwcdn.net/2xntB/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="478" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 **Notes about this chart:**
@@ -862,6 +873,14 @@ ggplot() +
 #### Excel
 
 ![](img/area.png)
+
+#### Datawrapper
+
+A stacked area chart with a line superimposed on top is not possible in Datawrapper. An alternative is to use a small multiples chart that tells the same story - that total spending (right-most multiple) is projected to exceed total revenues. Showing each component of spending helps show why.
+
+<iframe title="Spending is projected to exceed revenues from 2010 onwards, driven by growth in Social Security and Medicare" aria-label="Small multiple line chart" id="datawrapper-chart-4jpvv" src="https://datawrapper.dwcdn.net/4jpvv/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="322" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
+
 :::
 
 **Notes about this chart:**
@@ -938,6 +957,11 @@ ggplot(revenue_long, aes(x = year, y = value, fill = category)) +
 #### Excel
 
 ![](img/area-100-percent.png)
+
+#### Datawrapper
+
+<iframe title="This is the Title and Highlights the Key Takeaway of the Chart" aria-label="Area Chart" id="datawrapper-chart-dZULV" src="https://datawrapper.dwcdn.net/dZULV/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="477" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 **Notes about this chart:**
@@ -1035,6 +1059,14 @@ scale_x_discrete(expand = expansion(mult = c(0.01, 0.01)),
 #### Excel
 
 ![](img/stacked-column-categorical.png)
+
+#### Datawrapper
+
+Datawrapper does not support a vertical legend to the right of the chart. Of the various options, the horizontal legend across the top of the chart maximizes space and legibility.
+
+<iframe title="This is the Title and Highlights the Key Takeaway of the Chart" aria-label="Stacked column chart" id="datawrapper-chart-y9Uzs" src="https://datawrapper.dwcdn.net/y9Uzs/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="556" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
+
 :::
 
 **Notes about this chart:**
@@ -1127,6 +1159,11 @@ ggplot(income_composition) +
 #### Excel
 
 ![](img/grouped-column-categorical.png)
+
+#### Datawrapper
+
+<iframe title="This is the Title and Highlights the Key Takeaway of the Chart (Copy)" aria-label="Grouped column chart" id="datawrapper-chart-4ut2C" src="https://datawrapper.dwcdn.net/4ut2C/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="572" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 **Notes about this chart:**
@@ -1223,6 +1260,15 @@ Rather than use an area chart, we want to use a column chart to demonstrate that
 Contrast this with Excel, where it's possible to make area charts using discrete x-values. However, a bar chart is still better (shown below).
 
 ![](img/area-multiples.png) ![](img/bar-multiples.png)
+
+#### Datawrapper
+
+It's easy to arrange multiples by source of income or income level in Datawrapper. Either one may be more suitable to the story you're telling.
+
+<iframe title="This is the Title and Highlights the Key Takeaway of the Chart (Copy)" aria-label="Small multiple column chart" id="datawrapper-chart-zlt1G" src="https://datawrapper.dwcdn.net/zlt1G/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="411" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
+<iframe title="This is the Title and Highlights the Key Takeaway of the Chart (Copy)" aria-label="Small multiple column chart" id="datawrapper-chart-wyfED" src="https://datawrapper.dwcdn.net/wyfED/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="667" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 **Notes about this chart:** - If the story for this chart is about the distribution of any given series, small multiple area charts are the way to go - For example, it's easy to see that the lower-earning groups get most of their income from salary, whereas the highest-earners get more from capital gains - The colors here are unnecessary—there's no need to code the data by color because they're all separate. However, the contrast the colors give each category is visually appealing
@@ -1337,9 +1383,17 @@ ggplot(data, aes(x = year)) +
 #### Excel
 
 ![](img/line-chart.png)
+
+#### Datawrapper
+
+<iframe title="[ Insert title here ]" aria-label="Line chart" id="datawrapper-chart-vdsvw" src="https://datawrapper.dwcdn.net/vdsvw/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="447" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
-**Notes about this chart:** - Supposing the data in this chart is categorical, two contrasting colors are used. If the data were sequential, two shades of teal would be used - The x-axis is starting to get a little cramped. To free up some space, reduce the number of labels or change the year format
+**Notes about this chart:** 
+
+- Supposing the data in this chart is categorical, two contrasting colors are used. If the data were sequential, two shades of teal would be used
+- The x-axis is starting to get a little cramped. To free up some space, reduce the number of labels or change the year format
 
 ::: panel-tabset
 #### R
@@ -1380,6 +1434,11 @@ ggplot(data, aes(x = year, y = value)) +
 #### Excel
 
 ![](img/line.png)
+
+#### Datawrapper
+
+<iframe title="[ Insert title here ]" aria-label="Line chart" id="datawrapper-chart-lkcmB" src="https://datawrapper.dwcdn.net/lkcmB/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="394" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 **Notes about this chart:**
@@ -1477,6 +1536,13 @@ ggplot(piedata, aes(x = "", y = value)) +
 #### Excel
 
 ![](img/pie.png)
+
+#### Datawrapper
+
+Here, percentages are more useful than levels if we can't show both. 
+
+<iframe title="Composition of Discretionary Spending" aria-label="Pie Chart" id="datawrapper-chart-RcV67" src="https://datawrapper.dwcdn.net/RcV67/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="468" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 **Notes about this chart:**
@@ -1534,6 +1600,11 @@ ggplot(piedata, aes(x = series, y = value)) +
 #### Excel
 
 ![](img/pie-alternative.png)
+
+#### Datawrapper
+
+<iframe title="Composition of Discretionary Spending (Copy)" aria-label="Column Chart" id="datawrapper-chart-PplyW" src="https://datawrapper.dwcdn.net/PplyW/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="405" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 ::: panel-tabset
@@ -1591,6 +1662,13 @@ ggplot(income_data, aes(x = "", y = value, fill = category)) +
 #### Excel
 
 ![](img/pie-many.png)
+
+#### Datawrapper
+
+ Note that Datawrapper defaults to 5 pie slices and automatically consolidates the smallest remaining categories under a label such as "Other". This example overrides that default for consistency with the R and Excel examples.
+
+<iframe title="[ Insert title here ]" aria-label="Pie Chart" id="datawrapper-chart-F4XV7" src="https://datawrapper.dwcdn.net/F4XV7/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="468" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::
 
 **Notes about this chart:**
@@ -1647,4 +1725,9 @@ ggplot(income_data, aes(x = category, y = value, fill = category)) +
 #### Excel
 
 ![](img/pie-many-alternative.png)
+
+#### Datawrapper
+
+<iframe title="[ Insert title here ] (Copy)" aria-label="Column Chart" id="datawrapper-chart-7BAih" src="https://datawrapper.dwcdn.net/7BAih/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="395" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
 :::

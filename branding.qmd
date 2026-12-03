@@ -290,7 +290,7 @@ The following color combinations are intended to take some of the guess work out
 
 ### Three Groups (Sequential)
 
-**Option 1: Postive**
+**Option 1: Positive**
 
 ```{=html}
 <table style="width: 100%; border-collapse: collapse;">
@@ -344,7 +344,7 @@ The following color combinations are intended to take some of the guess work out
 
 ### Four Groups (Sequential)
 
-**Option 1: Postive**
+**Option 1: Positive**
 
 ```{=html}
 <table style="width: 100%; border-collapse: collapse;">
@@ -363,7 +363,7 @@ The following color combinations are intended to take some of the guess work out
 <tr>
 <td style="background-color: #6D342A; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 25%;">Poppy (4/4)<br>#6D342A</td>
 <td style="background-color: #F0573E; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 25%;">Poppy<br>#F0573E</td>
-<td style="background-color: #FF8C79; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 25%;">Poppy (2/4)<br>#FF8C79</td>
+<td style="background-color: #FF8C79; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 25%;">Poppy (2/4)<br>#FF8C79</td>
 <td style="background-color: #FFCDC4; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 25%;">Poppy (1/4)<br>#FFCDC4</td>
 </tr>
 </table>
@@ -415,7 +415,7 @@ The following color combinations are intended to take some of the guess work out
 
 ### Five Groups (Sequential)
 
-**Option 1: Postive (Defualt)**
+**Option 1: Positive (Default)**
 
 ```{=html}
 <table style="width: 100%; border-collapse: collapse;">
@@ -434,11 +434,11 @@ The following color combinations are intended to take some of the guess work out
 ```{=html}
 <table style="width: 100%; border-collapse: collapse;">
 <tr>
-<td style="background-color: #6D342A; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (1/5)<br>#6D342A</td>
-<td style="background-color: #AC4737; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (2/5)<br>#AC4737</td>
-<td style="background-color: #F0573E; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy<br>#F0573E</td>
-<td style="background-color: #FC7B66; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (4/5)<br>#FC7B66</td>
-<td style="background-color: #FFA393; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (5/5)<br>#FFA393</td>
+<td style="background-color: #6D342A; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (5/5)<br>#6D342A</td>
+<td style="background-color: #AC4737; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (4/5)<br>#AC4737</td>
+<td style="background-color: #F0573E; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy<br>#F0573E</td>
+<td style="background-color: #FC7B66; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (2/5)<br>#FC7B66</td>
+<td style="background-color: #FFA393; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 20%;">Poppy (1/5)<br>#FFA393</td>
 </tr>
 </table>
 ```
@@ -497,12 +497,12 @@ The following color combinations are intended to take some of the guess work out
 ```{=html}
 <table style="width: 100%; border-collapse: collapse;">
 <tr>
-<td style="background-color: #6D342A; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (1/5)<br>#6D342A</td>
-<td style="background-color: #AC4737; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (2/5)<br>#AC4737</td>
+<td style="background-color: #6D342A; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (6/6)<br>#6D342A</td>
+<td style="background-color: #AC4737; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (5/6)<br>#AC4737</td>
 <td style="background-color: #F0573E; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy<br>#F0573E</td>
-<td style="background-color: #FF7963; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (3/5)<br>#FF7963</td>
-<td style="background-color: #FFA090; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (4/5)<br>#FFA090</td>
-<td style="background-color: #FFCDC4; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (5/5)<br>#FFCDC4</td>
+<td style="background-color: #FF7963; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (3/6)<br>#FF7963</td>
+<td style="background-color: #FFA090; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (2/6)<br>#FFA090</td>
+<td style="background-color: #FFCDC4; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (1/6)<br>#FFCDC4</td>
 </tr>
 </table>
 ```
@@ -513,8 +513,8 @@ The following color combinations are intended to take some of the guess work out
 <table style="width: 100%; border-collapse: collapse;">
 <tr>
 <td style="background-color: #F0573E; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy<br>#F0573E</td>
-<td style="background-color: #FF8C79; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (4/5)<br>#FF8C79</td>
-<td style="background-color: #FFCDC4; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (5/5)<br>#FFCDC4</td>
+<td style="background-color: #FF8C79; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (2/3)<br>#FF8C79</td>
+<td style="background-color: #FFCDC4; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Poppy (1/3)<br>#FFCDC4</td>
 <td style="background-color: #b0d0db; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Teal (1/3)<br>#b0d0db</td>
 <td style="background-color: #75adc0; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Teal (2/3)<br>#75adc0</td>
 <td style="background-color: #008bb0; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 16.6%;">Teal<br>#008bb0</td>
@@ -524,16 +524,16 @@ The following color combinations are intended to take some of the guess work out
 
 ### Seven or More Groups ⚠️
 
-**Consider consolidating categories or breaking up the chart. Seven groups is really too many.**
+**Sequential scales**: consider consolidating categories or breaking up the chart. Seven groups is really too many.
 
-### Diverging (Eight Groups)
+**Diverging (Eight Groups)**
 
 ```{=html}
 <table style="width: 100%; border-collapse: collapse;">
 <tr>
 <td style="background-color: #6D342A; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 12.5%;">Poppy (4/4)<br>#6D342A</td>
 <td style="background-color: #F0573E; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 12.5%;">Poppy<br>#F0573E</td>
-<td style="background-color: #FF8C79; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 12.5%;">Poppy (2/4)<br>#FF8C79</td>
+<td style="background-color: #FF8C79; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 12.5%;">Poppy (2/4)<br>#FF8C79</td>
 <td style="background-color: #FFCDC4; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 12.5%;">Poppy (1/4)<br>#FFCDC4</td>
 <td style="background-color: #b0d0db; color: black; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 12.5%;">Teal (1/4)<br>#b0d0db</td>
 <td style="background-color: #75adc0; color: white; padding: 20px; text-align: center; font-weight: bold; border: 1px solid #ddd; width: 12.5%;">Teal (2/4)<br>#75adc0</td>
