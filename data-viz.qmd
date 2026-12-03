@@ -212,7 +212,7 @@ To ensure Datawrapper figures meeting TPC formatting guidelines, please consult 
 
 ![](img/print_figure_specs.png)
 
-**Tables**: Tables can be formatted manually in Excel to match the example tables provided in TPC's [publication templates](publications.qmd#templates). Tables can also be formatted in Datawrapper
+**Tables**: Tables can be formatted manually in Excel to match the example tables provided in TPC's [publication templates](publications.qmd#templates). Tables can also be formatted in Datawrapper. More guidance on tables is to come.
 
 ## R
 
@@ -242,12 +242,18 @@ The following examples use the styles and colors to illustrate common chart type
 - To show relative amounts
 - To break one numerical variable out into different subgroups with grouped or stacked bars or columns
 
+Use horizontal bars when you have a lot of categories you wish to show from in rank order. Horizontal bars can also better accommodate longer labels next to each bar. 
+
+Use vertical bars when you want to emphasize a fixed order among your categories (e.g. years, income groups, and age ranges).
+
+Sometimes one of the two options works better given space constraints. 
+
 **Style Tips**
 
-- Avoid 3D bars or columns
+- Avoid 3D bars or columns - they add visual clutter without providing additional information. 
 - The y-axis should start at zero ([there are a few instances when it is okay](http://qz.com/418083/its-ok-not-to-start-your-y-axis-at-zero/))
 - The width of the bars should be about twice the width of the space between the bars
-- If all the bars measure the same variable, make them all the same color. Different shades have no relevance to the data
+- If all the bars measure the same variable, make them all the same color. Different colors or shades have no relevance to the data
 - If you are showing fewer than 10 bars, consider eliminating the horizontal gridlines and y-axis line and directly labeling the data points
 - To differentiate subsets of data, projections, or averages, consider using a different color shade or gray
 - Legends should be stretched across the top of the chart and the order should match the order in the chart
@@ -1393,7 +1399,7 @@ It's easy to arrange multiples by source of income or income level in Datawrappe
 
 - The y-axis should always start at zero
 - When possible, directly label series. If too close together, use a legend
-- Avoid individual data markers
+- Avoid individual data markers except when there are relatively few data points - see below for an example.
 - Avoid dashed lines
 - In a single chart, try to keep the maximum number of lines to three or four
 - Legends should be stretched across the top of the chart and the order should match the order in the chart
@@ -1632,11 +1638,13 @@ ggplot(data, aes(x = year, y = value)) +
 
 ## Pie and Distribution Charts
 
-**When to Use a Pie Chart**
+**When and How to Use a Pie Chart**
 
 - Use them sparingly. Often a bar or column chart is better
-- Use pie charts when you want to show the relative relationship between two or three things
+- Use pie charts when you want to show the relative relationship between two or three things...four, five categories max.
 - When they add up to 100 percent
+- When individual slices are close to recognizable proportions like multiples of 25% perrcent. 
+- Arrange slices in order from greatest to largest to further aid legibility.
 
 ::: {.callout-warning}
 ## Cautions about Pie Charts
