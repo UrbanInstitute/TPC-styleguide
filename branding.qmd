@@ -1,6 +1,6 @@
 ---
 title: "Branding"
-subtitle: "Tax Policy Center Data Visualization Style Guide"
+subtitle: "TPC's colors and typography"
 
 twitter:
   card: "summary"
