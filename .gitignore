@@ -2,3 +2,5 @@
 /.quarto/
 **/*.quarto_ipynb
 /_site/
+/data-viz_cache/
+/data-viz_files/
