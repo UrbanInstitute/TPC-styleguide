@@ -567,6 +567,7 @@ ggplot(data, aes(x = quintile, y = value, fill = scenario)) +
 
 ![](img/grouped-column-3.png)
 
+
 ::: 
 
 **Notes about this chart:**

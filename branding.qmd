@@ -1,5 +1,6 @@
 ---
 title: "Branding"
+subtitle: "TPC's colors and typography"
 
 twitter:
   card: "summary"
