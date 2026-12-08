@@ -3,6 +3,8 @@ title: "Tax Policy Center Style Guide"
 subtitle: "Guidelines for creating uniform, professional publications and data visualizations"
 author: "Urban Institute"
 date: today
+aliases:
+  - public.html
 
 twitter:
   card: "summary"
